@@ -1,0 +1,21 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Email": "rpimiskern@gmail.com",
+                "Name": "Ryan Pimiskern"                
+            }
+        ],
+        "Category": "Peripherals",
+        "Description": "Battery status report for Model O Wireless",        
+        "EnabledByDefault": true,
+        "Icon": "mouse",
+        "Id": "com.github.plymer.mxw-batt",
+        "License": "GPL-2.0+",
+        "Name": "Model 0 Wireless Battery Status"
+        
+    },
+    "X-Plasma-API-Minimum-Version": "6.0",
+    "X-Plasma-NotificationAreaCategory": "SystemServices"
+}
