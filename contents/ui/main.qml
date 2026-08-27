@@ -6,7 +6,7 @@ import org.kde.plasma.components as PlasmaComponents3
 PlasmoidItem {
     id: root
 
-    property string command: "/home/ryan/.local/bin/mxw report battery"
+    property string command: "mxw report battery"
     property string sourceCommand: "/bin/sh -lc \"" + root.command + "\""
     property string valueText: "--"
     property bool showRefreshDebug: false
